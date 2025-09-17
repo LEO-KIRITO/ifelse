@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ifelse", "ifelse\ifelse.csproj", "{BB629952-77E2-4E75-BDBD-D15586A9CEB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TryCath", "TryCath\TryCath.csproj", "{0D904D79-3BB0-4D85-AB0D-D3DD244151E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB629952-77E2-4E75-BDBD-D15586A9CEB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB629952-77E2-4E75-BDBD-D15586A9CEB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB629952-77E2-4E75-BDBD-D15586A9CEB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB629952-77E2-4E75-BDBD-D15586A9CEB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D904D79-3BB0-4D85-AB0D-D3DD244151E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D904D79-3BB0-4D85-AB0D-D3DD244151E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D904D79-3BB0-4D85-AB0D-D3DD244151E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D904D79-3BB0-4D85-AB0D-D3DD244151E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
